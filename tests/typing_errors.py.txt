@@ -1,0 +1,12 @@
+# Uncomment any of these in a .py file and run `mypy` to see the checker catch it.
+#
+# from crumble.steps import bake, fill_dish, prepare_fruit
+# from crumble.pipeline import Pipeline
+#
+# Pipeline.start(prepare_fruit).then(bake)        # error: PreparedFruit != UnbakedCrumble
+# Pipeline.start(bake).then(fill_dish)            # error: BakedCrumble != PreparedFruit
+#
+# from crumble.units import Celsius, Minutes
+# from crumble.models import Recipe
+# Recipe(oven_temp=Minutes(40))                   # error: Minutes is not Celsius
+# Recipe(bake_time=180)                           # error: int is not Minutes
